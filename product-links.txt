@@ -1,0 +1,17 @@
+PurchaseBB 対象商品リンク（バックアップ）
+発売: 2026-07-08 12:00 JST / 先着・予定数終了 / カート投入で在庫約60分確保
+確認日時: 2026-07-08 00:xx JST 時点でいずれも「もうすぐ販売」
+
+★優先順（appsettings.json の Products もこの順）
+ 1. UX-20 スターター グローリーワルキューレLF  2,200円＋税
+    https://www.shop-shimamura.com/item/0363100014177/?cl=211
+ 2. BX-00 スターター ストームペガシス3-70RA     2,100円＋税  ※お1人さま2点限り
+    https://www.shop-shimamura.com/item/0363100014179/?cl=207
+ 3. BX-50 ランダムブースターVol.11               1,290円＋税
+    https://www.shop-shimamura.com/item/0363100014178/?cl=217
+
+メモ:
+- 本ツールは一覧検索を経由せず、上記URLへ「直接アクセス」してカート投入します
+  （12時の混雑対策）。当日にリンクを探す必要はありません。
+- リンクが変わっていた場合は `PurchaseBB find` で再取得し、appsettings.json を更新。
+- 一覧(バースデイ×ベイブレード): https://www.shop-shimamura.com/disp/itemlist/?q=ベイブレード&b=birthday
